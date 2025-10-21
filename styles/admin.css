@@ -1,0 +1,610 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.container {
+  width: 100vw;
+  height: 100vh;
+  background: #f2f2f2;
+  display: flex;
+}
+
+/* SIDEBAR  */
+.sidebar {
+  width: 240px;
+  height: 100%;
+  background-color: white;
+  border-right: 1px solid rgba(0, 0, 0, 0.1);
+}
+.side-wrapper {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+.side-wrapper h2 {
+  text-align: center;
+}
+
+.side-wrapper img {
+  width: 150px;
+  margin: 20px auto;
+}
+
+.side-wrapper .menu {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  padding: 20px;
+}
+
+.side-wrapper .menu a {
+  text-decoration: none;
+  height: 32px;
+  line-height: 32px;
+  background-color: #f2f2f2;
+  border-radius: 6px;
+  padding: 0 20px;
+  color: #1e1e1e;
+  font-weight: 500;
+  color: #525252;
+}
+
+.side-wrapper .menu a i{
+    width: 18px;
+}
+.side-wrapper .menu a.active {
+  background-color: #cccccc;
+}
+/* 
+.side-wrapper .menu a img{
+    width: 24px;
+} */
+
+.side-wrapper form {
+  padding: 20px;
+  margin-top: auto;
+}
+.side-wrapper form button {
+  width: 100%;
+  height: 32px;
+  border: none;
+  background-color: #fb7b76;
+  border-radius: 6px;
+  color: white;
+  cursor: pointer;
+}
+
+/* NAVBAR  */
+.navbar {
+  width: 100%;
+  height: 60px;
+  background-color: white;
+  border-bottom: 1px solid rgba(0, 0, 0, 0.1);
+}
+.nav-wrapper {
+  width: 100%;
+  height: 100%;
+  padding: 0 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.profile {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.user {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background-color: bisque;
+}
+
+/* MAIN  */
+.content {
+  width: calc(100vw - 240px);
+  background-color: rgb(19, 107, 77);
+}
+.main {
+  width: 100%;
+  height: calc(100vh - 60px);
+  background-color: #f2f2f2;
+}
+
+.main .wrapper {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+  padding: 32px;
+}
+
+.main .wrapper .total-container {
+  width: 100%;
+  height: 120px;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 32px;
+}
+
+.main .wrapper .total-container div {
+  background-color: white;
+  border-radius: 12px;
+  border: 1px solid rgba(0, 0, 0, 0.1);
+}
+
+.main .wrapper .graph-container {
+  width: 100%;
+  height: calc(100vh - 276px);
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 32px;
+}
+.main .wrapper .graph-container div {
+  background-color: white;
+  border-radius: 12px;
+  border: 1px solid rgba(0, 0, 0, 0.1);
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* livestock  */
+.main .livestock-wrapper {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  gap: 32px;
+  padding: 32px;
+}
+
+.main .livestock-wrapper .category {
+  padding: 32px;
+  background-color: white;
+  border-radius: 12px;
+  border: 1px solid rgba(0, 0, 0, 0.1);
+}
+
+.main .livestock-wrapper .category h3 {
+  margin-top: 12px;
+}
+
+.main .livestock-wrapper .category .inputs {
+  width: 100%;
+  display: flex;
+  margin-top: 6px;
+}
+
+.main .livestock-wrapper .category label {
+  width: 120px;
+}
+
+.main .livestock-wrapper .category input {
+  padding: 0 10px;
+  height: 32px;
+  border: none;
+  background-color: #f2f2f2;
+  border-radius: 6px;
+}
+
+.main .livestock-wrapper .category button {
+  margin-top: 32px;
+  width: 100%;
+  height: 32px;
+  border: none;
+  background-color: #49d170;
+  border-radius: 6px;
+  color: white;
+  cursor: pointer;
+}
+
+.main .livestock-table {
+  height: 100%;
+  flex-grow: 1;
+  padding: 32px;
+  background-color: white;
+  border-radius: 12px;
+  border: 1px solid rgba(0, 0, 0, 0.1);
+}
+
+.main .livestock-table button{
+    padding: 0 10px;
+    height: 32px;
+    border: none;
+    background-color: #fb7b76;
+    border-radius: 6px;
+    color: white;
+    cursor: pointer;
+}
+
+.main .livestock-table table {
+  margin-top: 24px;
+  width: 100%;
+  padding: 0;
+  border-spacing: 0;
+  border-collapse: collapse;
+  font-size: 14px;
+}
+
+.main .livestock-table table thead tr th {
+  text-align: left;
+  background-color: #cb8253;
+  padding: 6px;
+  color: white;
+}
+
+.main .livestock-table table tbody tr td {
+  padding: 6px;
+  border-bottom: 1px solid rgba(0, 0, 0, 0.1);
+}
+
+/* invoice  */
+.main .list-container {
+  width: 100%;
+  height: 100%;
+  padding: 10px 20px;
+}
+
+.main .list-container .desc {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+}
+
+.desc button {
+  width: 100px;
+  height: 32px;
+  border: none;
+  background-color: #49d170;
+  border-radius: 6px;
+  color: white;
+  cursor: pointer;
+}
+
+.main .list-container table {
+  font-size: 12px;
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+  border: none;
+
+  background-color: white;
+}
+
+.main .list-container th {
+  background-color: #7c7c7c;
+  text-align: left;
+  color: white;
+}
+
+.main .list-container th,
+td {
+  border: none;
+  padding: 12px;
+  border-bottom: 1px solid #ddd;
+}
+
+.status-badge {
+  padding: 4px 10px;
+  border-radius: 12px;
+  font-size: 12px;
+  font-weight: 600;
+  display: flex;
+  color: #fff;
+}
+
+.status-badge.pending {
+  background-color: #f0e24e;
+}
+
+.status-badge.completed {
+  background-color: #5cb85c;
+}
+
+.status-badge.cancelled {
+  background-color: #d9534f;
+}
+
+.main .list-container table button {
+  padding: 0 12px;
+  height: 24px;
+  border: none;
+  background-color: #5cb85c;
+  border-radius: 6px;
+  color: white;
+  cursor: pointer;
+}
+
+/* print  */
+.main .print-container {
+  width: 100%;
+  height: 100%;
+  padding: 10px 20px;
+}
+
+.main .print-container .desc {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+}
+
+.desc button {
+  width: 100px;
+  height: 32px;
+  border: none;
+  background-color: #49d170;
+  border-radius: 6px;
+  color: white;
+  cursor: pointer;
+}
+
+.main .print-container table {
+  font-size: 12px;
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+  border: none;
+
+  background-color: white;
+}
+
+.main .print-container th {
+  background-color: #7c7c7c;
+  text-align: left;
+  color: white;
+}
+
+.main .print-container th,
+td {
+  border: none;
+  padding: 12px;
+  border-bottom: 1px solid #ddd;
+}
+
+.status-badge {
+  padding: 4px 10px;
+  border-radius: 12px;
+  font-size: 12px;
+  font-weight: 600;
+  display: flex;
+  color: #fff;
+}
+
+.status-badge.pending {
+  background-color: #f0e24e;
+}
+
+.status-badge.completed {
+  background-color: #5cb85c;
+}
+
+.status-badge.cancelled {
+  background-color: #d9534f;
+}
+
+.main .print-container table button {
+  padding: 0 12px;
+  height: 24px;
+  border: none;
+  background-color: #5cb85c;
+  border-radius: 6px;
+  color: white;
+  cursor: pointer;
+}
+
+.action-btn {
+  padding: 6px 12px;
+  font-size: 14px;
+  border: none;
+  border-radius: 4px;
+  text-decoration: none;
+  margin-right: 5px;
+  color: white;
+}
+
+.action-btn.view {
+  background-color: #d4915e; /* blue */
+}
+
+.action-btn.print {
+  background-color: #28a745; /* green */
+}
+
+.receipt-container {
+  width: 100%;
+  height: 100%;
+  display: grid;
+  place-items: center;
+
+  position: relative;
+}
+
+.invoice-item {
+  width: 300px;
+  background-color: #fff;
+  border-radius: 12px;
+  /* box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08); */
+  border: 1px solid rgba(0, 0, 0, 0.1);
+
+  padding: 24px;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  color: #333;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  min-height: 300px;
+  position: relative;
+}
+
+.invoice-item h3 {
+  margin: 0;
+  font-size: 16px;
+  font-weight: 700;
+  color: #333;
+}
+
+.invoice-item .invoice-id {
+  color: #4a90e2;
+  font-weight: bold;
+  font-size: 14px;
+}
+
+.invoice-item .invoice-date {
+  position: absolute;
+  top: 24px;
+  right: 24px;
+  font-size: 13px;
+  color: #999;
+}
+
+.invoice-item .info-group {
+  margin-top: 20px;
+}
+
+.invoice-item .info-group p {
+  margin: 6px 0;
+  font-size: 14px;
+
+  display: flex;
+  justify-content: space-between;
+}
+
+.invoice-item .total {
+  margin-top: 20px;
+  font-size: 18px;
+  font-weight: bold;
+  color: #222;
+  border-top: 1px solid #eee;
+  padding-top: 12px;
+
+  display: flex;
+  justify-content: space-between;
+}
+
+.back {
+  position: absolute;
+  top: 20px;
+  left: 20px;
+
+  padding: 0 24px;
+  height: 32px;
+  border: none;
+  background-color: #fb7b76;
+  border-radius: 6px;
+  color: white;
+  cursor: pointer;
+  text-decoration: none;
+  line-height: 32px;
+  font-size: 12px;
+}
+
+.print {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+
+  padding: 0 24px;
+  height: 32px;
+  border: none;
+  background-color: #5cb85c;
+  border-radius: 6px;
+  color: white;
+  cursor: pointer;
+}
+
+@media print {
+    @page {
+      margin: 0;
+    }
+  
+    body * {
+      visibility: hidden;
+    }
+  
+    .invoice-item,
+    .invoice-item * {
+      visibility: visible;
+    }
+  
+    .invoice-item {
+      position: fixed;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      width: 300px;
+      background: white;
+      margin: 0;
+    }
+  
+    .print {
+      display: none;
+    }
+  }
+  .main .wrapper {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 32px;
+    padding: 32px;
+}
+
+.main .wrapper .total-container {
+    width: 100%;
+    height: 120px;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 32px;
+}
+
+.main .wrapper .total-container div {
+    background-color: white;
+    border-radius: 12px;
+    border: 1px solid rgba(0, 0, 0, 0.1);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-weight: 600;
+    font-size: 18px;
+    color: #333;
+}
+
+.main .wrapper .total-container div span {
+    font-size: 28px;
+    font-weight: 700;
+    margin-top: 6px;
+    color: #4a90e2;
+}
+
+.main .wrapper .graph-container {
+    width: 100%;
+    height: calc(100vh - 276px);
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 32px;
+}
+
+.main .wrapper .graph-container div {
+    background-color: white;
+    border-radius: 12px;
+    border: 1px solid rgba(0, 0, 0, 0.1);
+    padding: 16px;
+}
